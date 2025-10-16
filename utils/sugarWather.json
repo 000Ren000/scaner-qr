@@ -1,0 +1,339 @@
+{
+  "id": 472602565,
+  "codeFounded": true,
+  "checkResult": true,
+  "code": "0104612758020276215QdNddn.9e5M!\u001d937HNk",
+  "checkDate": 1756192557144,
+  "category": "softdrinks",
+  "salePointData": {
+    "inn": "246512326906",
+    "legalEntity": "ИП МИХАЛЬКОВА ТАМАРА АЛЕКСЕЕВНА",
+    "address": "Респ Хакасия, г Абакан, ул Крылова, 66",
+    "storeName": "ИП МИХАЛЬКОВА ТАМАРА АЛЕКСЕЕВНА",
+    "placeLat": 53.736515,
+    "placeLng": 91.447876,
+    "storeType": "offline",
+    "fiscalDriveNumber": "7381440800536447",
+    "idSp": "794652398"
+  },
+  "productName": "Напиток безалкогольный тонизирующий газированный \"WOW ENERGY\" без сахара со вкусом КРЕМ-СОДА",
+  "status": "item_sold_receipt",
+  "warning": "wrong_structure",
+  "codeResolveData": {
+    "gtin": "04612758020276",
+    "cis": "5QdNddn.9e5M!",
+    "gsOne": true,
+    "verified": true,
+    "valid": true,
+    "codeCategory": "softdrinks",
+    "rawCode": "0104612758020276215QdNddn.9e5M!\u001d937HNk",
+    "ais": {
+      "gtin": "04612758020276",
+      "serial": "5QdNddn.9e5M!",
+      "imitoEnd93": "7HNk"
+    },
+    "groups": [
+      23
+    ],
+    "found": true,
+    "country": 5,
+    "known": true,
+    "externalCodeType": "GS1_AISTR_SHORT",
+    "isBlocked": false
+  },
+  "catalogData": [
+    {
+      "good_id": 655771128,
+      "identified_by": [
+        {
+          "value": "4612758020276",
+          "type": "gtin",
+          "multiplier": 1,
+          "level": "trade-unit"
+        }
+      ],
+      "good_name": "Напиток безалкогольный тонизирующий газированный \"WOW ENERGY\" без сахара со вкусом КРЕМ-СОДА",
+      "is_kit": false,
+      "is_set": false,
+      "set_gtins": [],
+      "good_url": "https://национальный-каталог.рф/product/4612758020276-ru-napitok-bezalkogolnyi-toniziruyuschiy-gazirovannyi-wow-energy-bez-sahara-so-vkusom-krem-soda",
+      "good_status": "published",
+      "create_date": "2024-12-18 15:49:24",
+      "update_date": "2024-12-18 16:42:08",
+      "producer_inn": "7726392270",
+      "producer_name": "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ \"СЕМЕЙНЫЕ РЕЦЕПТЫ\"",
+      "categories": [
+        {
+          "cat_id": 239166,
+          "cat_name": "Напитки безалкогольные"
+        },
+        {
+          "cat_id": 239247,
+          "cat_name": "2202100000 Воды, включая минеральные и газированные, содержащие добавки сахара или других подслащивающих или вкусо-ароматических веществ"
+        }
+      ],
+      "brand_id": 1886607,
+      "brand_name": "WOW ENERGY",
+      "good_images": [],
+      "good_attrs": [
+        {
+          "attr_id": 3959,
+          "attr_name": "Группа ТНВЭД",
+          "attr_value": "2202",
+          "attr_value_type": "",
+          "attr_group_id": 22,
+          "attr_group_name": "Нормативно-сопроводительная документация",
+          "value_id": 6836515752,
+          "published_date": "2024-12-18T16:42:08+03:00"
+        },
+        {
+          "attr_id": 13933,
+          "attr_name": "Код ТНВЭД",
+          "attr_value": "2202100000",
+          "attr_value_type": "",
+          "attr_group_id": 22,
+          "attr_group_name": "Нормативно-сопроводительная документация",
+          "value_id": 6836515755,
+          "published_date": "2024-12-18T16:42:08+03:00"
+        },
+        {
+          "attr_id": 2478,
+          "attr_name": "Полное наименование товара",
+          "attr_value": "Напиток безалкогольный тонизирующий газированный \"WOW ENERGY\" без сахара со вкусом КРЕМ-СОДА",
+          "attr_value_type": "",
+          "attr_group_id": 24,
+          "attr_group_name": "Идентификация товара",
+          "value_id": 6836515758,
+          "published_date": "2024-12-18T16:42:08+03:00"
+        },
+        {
+          "attr_id": 2504,
+          "attr_name": "Товарный знак",
+          "attr_value": "WOW ENERGY",
+          "attr_value_id": 1886607,
+          "value_id": 6836515761,
+          "attr_value_type": "",
+          "attr_group_id": 24,
+          "attr_group_name": "Идентификация товара",
+          "published_date": "2024-12-18T16:42:08+03:00"
+        },
+        {
+          "attr_id": 22999,
+          "attr_name": "Характеристика упаковки",
+          "attr_value": "БАНКА МЕТАЛЛИЧЕСКАЯ ИЛИ ПОЛИМЕРНАЯ",
+          "attr_value_type": "",
+          "attr_group_id": 24,
+          "attr_group_name": "Идентификация товара",
+          "value_id": 6836515764,
+          "published_date": "2024-12-18T16:42:08+03:00"
+        },
+        {
+          "attr_id": 23792,
+          "attr_name": "Заявленный объём продукции",
+          "attr_value": "0.45",
+          "attr_value_type": "л",
+          "attr_group_id": 24,
+          "attr_group_name": "Идентификация товара",
+          "value_id": 6836515767,
+          "published_date": "2024-12-18T16:42:08+03:00"
+        },
+        {
+          "attr_id": 2630,
+          "attr_name": "Страна производства",
+          "attr_value": "Россия",
+          "attr_value_type": "",
+          "attr_group_id": 24,
+          "attr_group_name": "Идентификация товара",
+          "value_id": 6836515770,
+          "published_date": "2024-12-18T16:42:08+03:00"
+        },
+        {
+          "attr_id": 2710,
+          "attr_name": "Тип упаковки",
+          "attr_value": "БАНКА МЕТАЛЛИЧЕСКАЯ",
+          "attr_value_type": "",
+          "attr_group_id": 14,
+          "attr_group_name": "Тип и материал упаковки",
+          "value_id": 6836515773,
+          "published_date": "2024-12-18T16:42:08+03:00",
+          "gtin": "4612758020276",
+          "multiplier": "1.00",
+          "level": "trade-unit"
+        },
+        {
+          "attr_id": 2713,
+          "attr_name": "Материал упаковки",
+          "attr_value": "АЛЮМИНИЙ",
+          "attr_value_type": "",
+          "attr_group_id": 14,
+          "attr_group_name": "Тип и материал упаковки",
+          "value_id": 6836515776,
+          "published_date": "2024-12-18T16:42:08+03:00",
+          "gtin": "4612758020276",
+          "multiplier": "1.00",
+          "level": "trade-unit"
+        },
+        {
+          "attr_id": 15281,
+          "attr_name": "Тип продукта",
+          "attr_value": "НАПИТОК ЭНЕРГЕТИЧЕСКИЙ",
+          "attr_value_type": "",
+          "attr_group_id": 103,
+          "attr_group_name": "Потребительские свойства",
+          "value_id": 6836515779,
+          "published_date": "2024-12-18T16:42:08+03:00"
+        },
+        {
+          "attr_id": 23795,
+          "attr_name": "Тонизирующий (энергетический) напиток",
+          "attr_value": "ДА",
+          "attr_value_type": "",
+          "attr_group_id": 103,
+          "attr_group_name": "Потребительские свойства",
+          "value_id": 6836515782,
+          "published_date": "2024-12-18T16:42:08+03:00"
+        },
+        {
+          "attr_id": 23798,
+          "attr_name": "Содержит двуокись углерода",
+          "attr_value": "ДА",
+          "attr_value_type": "",
+          "attr_group_id": 103,
+          "attr_group_name": "Потребительские свойства",
+          "value_id": 6836515785,
+          "published_date": "2024-12-18T16:42:08+03:00"
+        },
+        {
+          "attr_id": 15305,
+          "attr_name": "Продукция для детского питания",
+          "attr_value": "НЕТ",
+          "attr_value_type": "",
+          "attr_group_id": 103,
+          "attr_group_name": "Потребительские свойства",
+          "value_id": 6836515788,
+          "published_date": "2024-12-18T16:42:08+03:00"
+        },
+        {
+          "attr_id": 15897,
+          "attr_name": "Специализированная пищевая продукция",
+          "attr_value": "НЕТ",
+          "attr_value_type": "",
+          "attr_group_id": 103,
+          "attr_group_name": "Потребительские свойства",
+          "value_id": 6836515791,
+          "published_date": "2024-12-18T16:42:08+03:00"
+        },
+        {
+          "attr_id": 7,
+          "attr_name": "Вкус",
+          "attr_value": "КРЕМ-СОДА",
+          "attr_value_type": "",
+          "attr_group_id": 103,
+          "attr_group_name": "Потребительские свойства",
+          "value_id": 6836515794,
+          "published_date": "2024-12-18T16:42:08+03:00"
+        },
+        {
+          "attr_id": 23801,
+          "attr_name": "Содержит подслащивающее вещество",
+          "attr_value": "НЕТ",
+          "attr_value_type": "",
+          "attr_group_id": 103,
+          "attr_group_name": "Потребительские свойства",
+          "value_id": 6836515797,
+          "published_date": "2024-12-18T16:42:08+03:00"
+        },
+        {
+          "attr_id": 23807,
+          "attr_name": "Количество углеводов, г/100 мл",
+          "attr_value": "0.0",
+          "attr_value_type": "",
+          "attr_group_id": 6,
+          "attr_group_name": "Пищевая ценность",
+          "value_id": 6836515800,
+          "published_date": "2024-12-18T16:42:08+03:00"
+        },
+        {
+          "attr_id": 2483,
+          "attr_name": "Состав",
+          "attr_value": "вода подготовленная, регуляторы кислотности (лимонная кислота, цитрат натрия 3-замещенный), кофеин, таурин, ниацин, экстракт семян гуараны, экстракт женьшеня, ароматизаторы, подсластитель сукралоза, консерванты: бензоат натрия,сорбат калия, красители: солнечный закат Е110, витамины (С, В1, В3, В5, В6, В7, В9, В12).",
+          "attr_value_type": "",
+          "attr_group_id": 26,
+          "attr_group_name": "Состав",
+          "value_id": 6836515803,
+          "published_date": "2024-12-18T16:42:08+03:00"
+        },
+        {
+          "attr_id": 13796,
+          "attr_name": "Код подакцизного товара (СКПТ)",
+          "attr_value": "НЕ ЯВЛЯЕТСЯ ПОДАКЦИЗНЫМ ТОВАРОМ",
+          "attr_value_type": "",
+          "attr_group_id": 22,
+          "attr_group_name": "Нормативно-сопроводительная документация",
+          "value_id": 6836515806,
+          "published_date": "2024-12-18T16:42:08+03:00"
+        }
+      ],
+      "good_reviews": [],
+      "good_reviews_count": 0,
+      "good_prices": [],
+      "is_tech_gtin": false,
+      "first_sign_date": "2024-12-18 16:42:08"
+    }
+  ],
+  "softdrinksData": {
+    "codeData": {
+      "cis": "0104612758020276215QdNddn.9e5M!",
+      "gtin": "04612758020276",
+      "sgtin": "046127580202765QdNddn.9e5M!"
+    },
+    "tnvd": "2202100000",
+    "productName": "Напиток безалкогольный тонизирующий газированный \"WOW ENERGY\" без сахара со вкусом КРЕМ-СОДА",
+    "producerName": "ООО \"ВПК\"",
+    "emissionDate": 1734586001616,
+    "producedDate": 1734566400000,
+    "applicationDate": 1734688698690,
+    "brand": "WOW ENERGY",
+    "certDoc": {
+      "certDocType": "CONFORMITY_DECLARATION",
+      "number": "ЕАЭС N RU Д-RU.РА11.В.60630/24",
+      "date": 1734480000000,
+      "indx": 68775012
+    },
+    "certDocList": [
+      {
+        "certDocType": "CONFORMITY_DECLARATION",
+        "number": "ЕАЭС N RU Д-RU.РА11.В.60630/24",
+        "date": 1734480000000,
+        "indx": 68775012
+      }
+    ],
+    "status": "RETIRED",
+    "lastDocId": "44227381440800536447482",
+    "country": "RU",
+    "productProperty": {
+      "emissionType": "LOCAL",
+      "packType": "UNIT",
+      "producerInn": "6700006993",
+      "productType": "НАПИТОК ЭНЕРГЕТИЧЕСКИЙ",
+      "structure": "вода подготовленная, регуляторы кислотности (лимонная кислота, цитрат натрия 3-замещенный), кофеин, таурин, ниацин, экстракт семян гуараны, экстракт женьшеня, ароматизаторы, подсластитель сукралоза, консерванты: бензоат натрия,сорбат калия, красители: солнечный закат Е110, витамины (С, В1, В3, В5, В6, В7, В9, В12).",
+      "babyFoodProduct": "НЕТ",
+      "isTonicDrink": "ДА",
+      "volumeProduct": "0.45 л",
+      "paymentGroup": 2
+    },
+    "cisInfo": {
+      "withdrawReason": "RETAIL",
+      "receiptDate": 1756211820000
+    },
+    "innerItems": {
+      "countChildren": 0
+    },
+    "introducedDate": 1734689401063,
+    "expirationDate": "2026-06-19T00:00:00Z",
+    "manufacturerName": "ООО \"ВПК\"",
+    "markWithdraw": true
+  },
+  "wrongDocs": false,
+  "statusV2": "item_sold_receipt"
+}

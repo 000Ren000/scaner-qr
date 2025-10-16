@@ -1,0 +1,537 @@
+{
+  "id": 471934362,
+  "codeFounded": true,
+  "checkResult": true,
+  "code": "0104607038707619215U)?J2\u001d93bEBU",
+  "checkDate": 1756090981674,
+  "category": "milk",
+  "productName": "10% сливки ультрапастеризованные \"литвиновские\"",
+  "status": "ok",
+  "warning": "ok",
+  "isPerishable": false,
+  "expiration": 13121818326,
+  "codeResolveData": {
+    "gtin": "04607038707619",
+    "cis": "5U)?J2",
+    "gsOne": true,
+    "verified": true,
+    "valid": true,
+    "codeCategory": "milk",
+    "rawCode": "0104607038707619215U)?J2\u001d93bEBU",
+    "ais": {
+      "gtin": "04607038707619",
+      "serial": "5U)?J2",
+      "imitoEnd93": "bEBU"
+    },
+    "groups": [
+      8
+    ],
+    "found": true,
+    "country": 5,
+    "known": true,
+    "externalCodeType": "GS1_AISTR_SHORT",
+    "isBlocked": false
+  },
+  "catalogData": [
+    {
+      "good_id": 84891189,
+      "identified_by": [
+        {
+          "value": "4607038707619",
+          "type": "gtin",
+          "multiplier": 1,
+          "level": "trade-unit"
+        },
+        {
+          "value": "14607038707616",
+          "type": "gtin",
+          "multiplier": 27,
+          "level": "box"
+        }
+      ],
+      "good_name": "10% сливки ультрапастеризованные \"литвиновские\"",
+      "is_kit": false,
+      "is_set": false,
+      "set_gtins": [],
+      "good_url": "https://национальный-каталог.рф/product/4607038707619-ru-10-slivki-ultrapasterizovannye-litvinovskie",
+      "good_status": "published",
+      "create_date": "2021-08-03 10:30:36",
+      "update_date": "2023-10-20 04:51:32",
+      "producer_inn": "4213003797",
+      "producer_name": "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ \"МОЛОЧНОЕ ПРОИЗВОДСТВЕННОЕ ОБЪЕДИНЕНИЕ \"СКОМОРОШКА\"",
+      "categories": [
+        {
+          "cat_id": 230988,
+          "cat_name": "Молочная продукция"
+        },
+        {
+          "cat_id": 234281,
+          "cat_name": "0401 Молоко и сливки, несгущенные и без добавления сахара или других подслащивающих веществ"
+        }
+      ],
+      "brand_id": 1380249,
+      "brand_name": "Литвиновские",
+      "good_images": [],
+      "good_attrs": [
+        {
+          "attr_id": 13,
+          "attr_name": "Происхождение сырья",
+          "attr_value": "КОРОВА",
+          "attr_value_type": "",
+          "attr_group_id": 103,
+          "attr_group_name": "Потребительские свойства",
+          "value_id": 664961894,
+          "published_date": "2021-08-18T06:48:03+03:00"
+        },
+        {
+          "attr_id": 14,
+          "attr_name": "Жирность, %",
+          "attr_value": "10",
+          "attr_value_type": "",
+          "attr_group_id": 103,
+          "attr_group_name": "Потребительские свойства",
+          "value_id": 664961900,
+          "published_date": "2021-08-18T06:48:03+03:00"
+        },
+        {
+          "attr_id": 71,
+          "attr_name": "Срок годности",
+          "attr_value": "180",
+          "attr_value_type": "сут.",
+          "attr_group_id": 7,
+          "attr_group_name": "Эксплуатация и условия хранения",
+          "value_id": 2661193792,
+          "published_date": "2023-10-20T04:51:31+03:00"
+        },
+        {
+          "attr_id": 2478,
+          "attr_name": "Полное наименование товара",
+          "attr_value": "10% сливки ультрапастеризованные \"литвиновские\"",
+          "attr_value_type": "",
+          "attr_group_id": 24,
+          "attr_group_name": "Идентификация товара",
+          "value_id": 664961846,
+          "published_date": "2021-08-18T06:48:03+03:00"
+        },
+        {
+          "attr_id": 2483,
+          "attr_name": "Состав",
+          "attr_value": "сливки нормализованные.",
+          "attr_value_type": "",
+          "attr_group_id": 26,
+          "attr_group_name": "Состав",
+          "value_id": 664961915,
+          "published_date": "2021-08-18T06:48:03+03:00"
+        },
+        {
+          "attr_id": 2502,
+          "attr_name": "Изготовитель / Производственная площадка",
+          "attr_value": "ООО «Молочное производственное объединение «Скоморошка»",
+          "attr_value_id": "",
+          "value_id": 2491274432,
+          "attr_value_type": "RU",
+          "attr_group_id": 25,
+          "attr_group_name": "Идентификация Участников Оборота Товаров",
+          "published_date": "2023-08-03T05:10:51+03:00"
+        },
+        {
+          "attr_id": 2503,
+          "attr_name": "Производитель",
+          "attr_value": "ООО «Молочное производственное объединение «Скоморошка»",
+          "attr_value_id": "",
+          "value_id": 2491274429,
+          "attr_value_type": "",
+          "attr_group_id": 25,
+          "attr_group_name": "Идентификация Участников Оборота Товаров",
+          "published_date": "2023-08-03T05:10:51+03:00"
+        },
+        {
+          "attr_id": 2504,
+          "attr_name": "Товарный знак",
+          "attr_value": "Литвиновские",
+          "attr_value_id": 1380249,
+          "value_id": 664961867,
+          "attr_value_type": "",
+          "attr_group_id": 24,
+          "attr_group_name": "Идентификация товара",
+          "published_date": "2023-08-23T06:10:45+03:00"
+        },
+        {
+          "attr_id": 2630,
+          "attr_name": "Страна производства",
+          "attr_value": "Россия",
+          "attr_value_type": "",
+          "attr_group_id": 24,
+          "attr_group_name": "Идентификация товара",
+          "value_id": 2491274405,
+          "published_date": "2023-08-03T05:10:51+03:00"
+        },
+        {
+          "attr_id": 2710,
+          "attr_name": "Тип упаковки",
+          "attr_value": "ПАКЕТ ПРЯМОУГОЛЬНЫЙ",
+          "attr_value_type": "",
+          "attr_group_id": 14,
+          "attr_group_name": "Тип и материал упаковки",
+          "value_id": 664961876,
+          "published_date": "2021-08-18T06:48:03+03:00",
+          "gtin": "4607038707619",
+          "multiplier": "1.00",
+          "level": "trade-unit"
+        },
+        {
+          "attr_id": 2713,
+          "attr_name": "Материал упаковки",
+          "attr_value": "КАРТОН",
+          "attr_value_type": "",
+          "attr_group_id": 14,
+          "attr_group_name": "Тип и материал упаковки",
+          "value_id": 664961879,
+          "published_date": "2021-08-18T06:48:03+03:00",
+          "gtin": "4607038707619",
+          "multiplier": "1.00",
+          "level": "trade-unit"
+        },
+        {
+          "attr_id": 2817,
+          "attr_name": "Номер декларации о соответствии (атрибут в архиве)",
+          "attr_value": "ЕАЭС N RU Д-RU.РА06.В.21102/23",
+          "attr_value_type": "",
+          "attr_group_id": 1065,
+          "attr_group_name": "Разрешительная документация",
+          "published_date": "2023-10-20T04:51:31+03:00",
+          "value_id": 2661193798
+        },
+        {
+          "attr_id": 3959,
+          "attr_name": "Группа ТНВЭД",
+          "attr_value": "0401",
+          "attr_value_type": "",
+          "attr_group_id": 22,
+          "attr_group_name": "Нормативно-сопроводительная документация",
+          "value_id": 664961921,
+          "published_date": "2021-08-18T06:48:03+03:00"
+        },
+        {
+          "attr_id": 4404,
+          "attr_name": "ГОСТ / ТУ / СТО / Спецификация",
+          "attr_value": "31451-2013",
+          "attr_value_type": "ГОСТ",
+          "attr_group_id": 22,
+          "attr_group_name": "Нормативно-сопроводительная документация",
+          "value_id": 2491274411,
+          "published_date": "2023-08-03T05:10:51+03:00"
+        },
+        {
+          "attr_id": 4424,
+          "attr_name": "Наименование упаковки товара",
+          "attr_value": "10% сливки ультрапастеризованные \"литвиновские\" 27X",
+          "attr_value_type": "",
+          "attr_group_id": 24,
+          "attr_group_name": "Идентификация товара",
+          "value_id": 664961855,
+          "published_date": "2021-08-18T06:48:03+03:00",
+          "gtin": "14607038707616",
+          "multiplier": "27.00",
+          "level": "box"
+        },
+        {
+          "attr_id": 13763,
+          "attr_name": "Идентификатор вложения в упаковку (GTIN)",
+          "attr_value": "4607038707619",
+          "attr_value_type": "",
+          "attr_group_id": 81,
+          "attr_group_name": "Содержимое упаковки",
+          "value_id": 664961945,
+          "published_date": "2021-08-18T06:48:03+03:00",
+          "gtin": "14607038707616",
+          "multiplier": "27.00",
+          "level": "box"
+        },
+        {
+          "attr_id": 13836,
+          "attr_name": "Номер технического регламента",
+          "attr_value": "ТР ТС 033/2013 \"О безопасности молока и молочной продукции\"",
+          "attr_value_type": "",
+          "attr_group_id": 22,
+          "attr_group_name": "Нормативно-сопроводительная документация",
+          "value_id": 2491274414,
+          "published_date": "2023-08-03T05:10:51+03:00"
+        },
+        {
+          "attr_id": 13836,
+          "attr_name": "Номер технического регламента",
+          "attr_value": "ТР ТС 021/2011 \"О безопасности пищевой продукции\"",
+          "attr_value_type": "",
+          "attr_group_id": 22,
+          "attr_group_name": "Нормативно-сопроводительная документация",
+          "value_id": 2491274417,
+          "published_date": "2023-08-03T05:10:51+03:00"
+        },
+        {
+          "attr_id": 13836,
+          "attr_name": "Номер технического регламента",
+          "attr_value": "ТР ТС 022/2011 \"Пищевая продукция в части ее маркировки\"",
+          "attr_value_type": "",
+          "attr_group_id": 22,
+          "attr_group_name": "Нормативно-сопроводительная документация",
+          "value_id": 2491274420,
+          "published_date": "2023-08-03T05:10:51+03:00"
+        },
+        {
+          "attr_id": 13933,
+          "attr_name": "Код ТНВЭД",
+          "attr_value": "0401501100",
+          "attr_value_type": "",
+          "attr_group_id": 22,
+          "attr_group_name": "Нормативно-сопроводительная документация",
+          "value_id": 664961924,
+          "published_date": "2021-08-18T06:48:03+03:00"
+        },
+        {
+          "attr_id": 15281,
+          "attr_name": "Тип продукта",
+          "attr_value": "СЛИВКИ ПИТЬЕВЫЕ",
+          "attr_value_type": "",
+          "attr_group_id": 103,
+          "attr_group_name": "Потребительские свойства",
+          "value_id": 664961888,
+          "published_date": "2021-08-18T06:48:03+03:00"
+        },
+        {
+          "attr_id": 15305,
+          "attr_name": "Продукция для детского питания",
+          "attr_value": "НЕТ",
+          "attr_value_type": "",
+          "attr_group_id": 103,
+          "attr_group_name": "Потребительские свойства",
+          "value_id": 664961909,
+          "published_date": "2021-08-18T06:48:03+03:00"
+        },
+        {
+          "attr_id": 15448,
+          "attr_name": "Заявленный объём / вес нетто",
+          "attr_value": "200",
+          "attr_value_type": "мл",
+          "attr_group_id": 24,
+          "attr_group_name": "Идентификация товара",
+          "value_id": 664961861,
+          "published_date": "2021-08-18T06:48:03+03:00"
+        },
+        {
+          "attr_id": 15653,
+          "attr_name": "Подлежит ветеринарному контролю (надзору)",
+          "attr_value": "ДА",
+          "attr_value_type": "",
+          "attr_group_id": 1024,
+          "attr_group_name": "Данные для ФГИС ВетИС",
+          "value_id": 664961927,
+          "published_date": "2021-08-18T06:48:03+03:00"
+        },
+        {
+          "attr_id": 15897,
+          "attr_name": "Специализированная пищевая продукция",
+          "attr_value": "НЕТ",
+          "attr_value_type": "",
+          "attr_group_id": 103,
+          "attr_group_name": "Потребительские свойства",
+          "value_id": 664961912,
+          "published_date": "2021-08-18T06:48:03+03:00"
+        },
+        {
+          "attr_id": 15952,
+          "attr_name": "Тип продукции",
+          "attr_value": "Пищевые продукты",
+          "attr_value_type": "",
+          "attr_group_id": 1024,
+          "attr_group_name": "Данные для ФГИС ВетИС",
+          "value_id": 664961930,
+          "published_date": "2021-08-18T06:48:03+03:00"
+        },
+        {
+          "attr_id": 15955,
+          "attr_name": "Продукция",
+          "attr_value": "Молоко и молочная продукция",
+          "attr_value_type": "",
+          "attr_group_id": 1024,
+          "attr_group_name": "Данные для ФГИС ВетИС",
+          "value_id": 664961933,
+          "published_date": "2021-08-18T06:48:03+03:00"
+        },
+        {
+          "attr_id": 15958,
+          "attr_name": "Вид продукции",
+          "attr_value": "сливки ультрапастеризованные",
+          "attr_value_type": "",
+          "attr_group_id": 1024,
+          "attr_group_name": "Данные для ФГИС ВетИС",
+          "value_id": 664961936,
+          "published_date": "2021-08-18T06:48:03+03:00"
+        },
+        {
+          "attr_id": 15961,
+          "attr_name": "Категория продукции",
+          "attr_value": "Готовая продукция",
+          "attr_value_type": "",
+          "attr_group_id": 1024,
+          "attr_group_name": "Данные для ФГИС ВетИС",
+          "value_id": 664961939,
+          "published_date": "2021-08-18T06:48:03+03:00"
+        },
+        {
+          "attr_id": 15967,
+          "attr_name": "Предприятие-производитель",
+          "attr_value": "b279600a-c82a-4671-a233-9f219f987377",
+          "attr_value_type": "",
+          "attr_group_id": 84,
+          "attr_group_name": "ФГИС ВетИС",
+          "value_id": 2491274426,
+          "published_date": "2023-08-03T05:10:51+03:00"
+        },
+        {
+          "attr_id": 15973,
+          "attr_name": "ГОСТ",
+          "attr_value": "31451-2013",
+          "attr_value_type": "ГОСТ",
+          "attr_group_id": 1024,
+          "attr_group_name": "Данные для ФГИС ВетИС",
+          "value_id": 664961942,
+          "published_date": "2021-08-18T06:48:03+03:00"
+        },
+        {
+          "attr_id": 21500,
+          "attr_name": "Срок хранения до 40 суток (включительно)",
+          "attr_value": "НЕТ",
+          "attr_value_type": "",
+          "attr_group_id": 7,
+          "attr_group_name": "Эксплуатация и условия хранения",
+          "value_id": 664961918,
+          "published_date": "2021-08-18T06:48:03+03:00"
+        },
+        {
+          "attr_id": 22269,
+          "attr_name": "Товар с переменным количеством",
+          "attr_value": "НЕТ",
+          "attr_value_type": "",
+          "attr_group_id": 24,
+          "attr_group_name": "Идентификация товара",
+          "value_id": 1055707119,
+          "published_date": "2022-03-23T06:52:03+03:00"
+        },
+        {
+          "attr_id": 22464,
+          "attr_name": "Срок и условия хранения",
+          "attr_value": "при температуре от +2°С до +25°С - 180сут.",
+          "attr_value_type": "1",
+          "attr_group_id": 7,
+          "attr_group_name": "Эксплуатация и условия хранения",
+          "value_id": 2491274408,
+          "published_date": "2023-08-03T05:10:51+03:00"
+        },
+        {
+          "attr_id": 23557,
+          "attr_name": "Декларация о соответствии",
+          "attr_value": "520412",
+          "attr_value_type": "",
+          "attr_group_id": 1065,
+          "attr_group_name": "Разрешительная документация",
+          "value_id": 2491274423,
+          "published_date": "2023-10-20T04:51:31+03:00"
+        },
+        {
+          "attr_id": 23811,
+          "attr_name": "Автоприкрепление сведений по ДС/СС к кодам идентификации",
+          "attr_value": "ДА",
+          "attr_value_type": "",
+          "attr_group_id": 1065,
+          "attr_group_name": "Разрешительная документация",
+          "value_id": 2661193795,
+          "published_date": "2023-10-20T04:51:31+03:00"
+        }
+      ],
+      "good_reviews": [],
+      "good_reviews_count": 0,
+      "good_prices": [],
+      "is_tech_gtin": false,
+      "first_sign_date": "2021-08-18 06:48:04"
+    }
+  ],
+  "milkData": {
+    "codeData": {
+      "cis": "0104607038707619215U)?J2",
+      "gtin": "04607038707619",
+      "sgtin": "046070387076195U)?J2"
+    },
+    "tnvd": "0401501100",
+    "productName": "10% сливки ультрапастеризованные \"литвиновские\"",
+    "producerName": "ООО \"МПО \"СКОМОРОШКА\"",
+    "producedDate": 1753660800000,
+    "introducedDate": 1753749915247,
+    "applicationDate": 1753749086035,
+    "brand": "Литвиновские",
+    "certDoc": {
+      "certDocType": "CONFORMITY_DECLARATION",
+      "number": "ЕАЭС N RU Д-RU.РА06.В.21102/23",
+      "date": 1691366400000,
+      "indx": 520412
+    },
+    "certDocList": [
+      {
+        "certDocType": "CONFORMITY_DECLARATION",
+        "number": "ЕАЭС N RU Д-RU.РА06.В.21102/23",
+        "date": 1691366400000,
+        "indx": 520412
+      }
+    ],
+    "status": "INTRODUCED",
+    "country": "RU",
+    "productProperty": {
+      "emissionType": "LOCAL",
+      "packType": "UNIT",
+      "fat": "10",
+      "structure": "сливки нормализованные.",
+      "volumeWeight": "200 мл",
+      "producerInn": "4213003797",
+      "paymentGroup": 2
+    },
+    "prVetDocumentLink": "https://mercury.vetrf.ru/pub/operatorui?_action=findVetDocumentFormByUuid&uuid=e4e4643e-28ce-4f8d-83a7-9932202610d1",
+    "prVetDocument": "e4e4643e-28ce-4f8d-83a7-9932202610d1",
+    "innerItems": {
+      "countChildren": 0
+    },
+    "cisInfo": {},
+    "isRb": false,
+    "expireDate": 1769212800000,
+    "expirationDate": "2026-01-24T00:00:00.000Z",
+    "isPerishable": false,
+    "expiration": 13121818326,
+    "lastDocId": "9f4a4016-03b6-434b-951b-aa394f5fac9b",
+    "vsdStatus": "CONFIRMED",
+    "markWithdraw": false,
+    "manufacturerName": "ООО \"МПО \"СКОМОРОШКА\""
+  },
+  "expirations": [
+    {
+      "gtin": "04607038707619",
+      "showDetails": false,
+      "showIcons": false,
+      "showTimer": true,
+      "expirationDescription": [
+        {
+          "order": 10,
+          "icon": "ok",
+          "expiration": "Годен ещё больше 4 месяцев",
+          "conditions": "До 24 января 2026",
+          "timer": {
+            "percent": 84,
+            "color": "green",
+            "text": "84%"
+          }
+        }
+      ]
+    }
+  ],
+  "wrongDocs": false,
+  "vsdStatus": "CONFIRMED",
+  "statusV2": "ok"
+}

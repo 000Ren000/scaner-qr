@@ -1,0 +1,463 @@
+{
+  "id": 470706167,
+  "codeFounded": true,
+  "checkResult": false,
+  "code": "0104607058925529215w:Dop\u001d93Ao9E",
+  "checkDate": 1755835130708,
+  "category": "milk",
+  "salePointData": {
+    "inn": "190108819532",
+    "legalEntity": "ИП КОКОВ ВЯЧЕСЛАВ МИХАЙЛОВИЧ",
+    "address": "Респ Хакасия, г Абакан, ул Крылова, 34",
+    "storeName": "ИП КОКОВ ВЯЧЕСЛАВ МИХАЙЛОВИЧ",
+    "placeLat": 53.73742,
+    "placeLng": 91.461647,
+    "storeType": "offline",
+    "fiscalDriveNumber": "7384440800424417",
+    "idSp": "182605546"
+  },
+  "productName": "Биойогурт фруктовый \"лесная ягода\" 2,5%",
+  "status": "expired_sold",
+  "warning": "ok",
+  "isPerishable": false,
+  "expiration": -878330708,
+  "codeResolveData": {
+    "gtin": "04607058925529",
+    "cis": "5w:Dop",
+    "gsOne": true,
+    "verified": true,
+    "valid": true,
+    "codeCategory": "milk",
+    "rawCode": "0104607058925529215w:Dop\u001d93Ao9E",
+    "ais": {
+      "gtin": "04607058925529",
+      "serial": "5w:Dop",
+      "imitoEnd93": "Ao9E"
+    },
+    "groups": [
+      8
+    ],
+    "found": true,
+    "country": 5,
+    "known": true,
+    "externalCodeType": "GS1_AISTR_SHORT",
+    "isBlocked": false
+  },
+  "catalogData": [
+    {
+      "good_id": 135903189,
+      "identified_by": [
+        {
+          "value": "4607058925529",
+          "type": "gtin",
+          "multiplier": 1,
+          "level": "trade-unit"
+        },
+        {
+          "value": "4607058925604",
+          "type": "gtin",
+          "multiplier": 6,
+          "level": "inner-pack"
+        }
+      ],
+      "good_name": "Биойогурт фруктовый \"лесная ягода\" 2,5%",
+      "is_kit": false,
+      "is_set": false,
+      "set_gtins": [],
+      "good_url": "https://национальный-каталог.рф/product/4607058925529-ru-bioyogurt-fruktovyy-lesnaya-yagoda-25",
+      "good_status": "published",
+      "create_date": "2022-07-07 09:50:30",
+      "update_date": "2023-10-27 11:38:59",
+      "producer_inn": "2442012944",
+      "producer_name": "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ \"САЯНМОЛОКО\"",
+      "categories": [
+        {
+          "cat_id": 230988,
+          "cat_name": "Молочная продукция"
+        },
+        {
+          "cat_id": 234287,
+          "cat_name": "0403 Пахта, свернувшиеся молоко и сливки, йогурт, кефир и прочие ферментированные или сквашенные молоко и сливки, сгущенные или несгущенные, с добавлением или без добавления сахара или других подслащивающих веществ, со вкусо-ароматическими добавками или б"
+        }
+      ],
+      "brand_id": 1038867,
+      "brand_name": "Семёнишна",
+      "good_images": [],
+      "good_attrs": [
+        {
+          "attr_id": 13,
+          "attr_name": "Происхождение сырья",
+          "attr_value": "КОРОВА",
+          "attr_value_type": "",
+          "attr_group_id": 103,
+          "attr_group_name": "Потребительские свойства",
+          "value_id": 1202966349,
+          "published_date": "2022-07-08T03:46:37+03:00"
+        },
+        {
+          "attr_id": 14,
+          "attr_name": "Жирность, %",
+          "attr_value": "2.5",
+          "attr_value_type": "",
+          "attr_group_id": 103,
+          "attr_group_name": "Потребительские свойства",
+          "value_id": 1202966352,
+          "published_date": "2022-07-08T03:46:37+03:00"
+        },
+        {
+          "attr_id": 2478,
+          "attr_name": "Полное наименование товара",
+          "attr_value": "Биойогурт фруктовый \"лесная ягода\" 2,5%",
+          "attr_value_type": "",
+          "attr_group_id": 24,
+          "attr_group_name": "Идентификация товара",
+          "value_id": 1202966316,
+          "published_date": "2022-07-08T03:46:37+03:00"
+        },
+        {
+          "attr_id": 2483,
+          "attr_name": "Состав",
+          "attr_value": "молоко цельное,молоко обезжиренное,молоко сухое обезжиренное, наполнитель для пищевых продуктов \"Лесная ягода\" (сахар,патока кукурузная, пюре фруктово-ягодное,вода,загуститель (модифицированный крахмал), краситель",
+          "attr_value_type": "",
+          "attr_group_id": 26,
+          "attr_group_name": "Состав",
+          "value_id": 1202966361,
+          "published_date": "2022-07-08T03:46:37+03:00"
+        },
+        {
+          "attr_id": 2504,
+          "attr_name": "Товарный знак",
+          "attr_value": "Семёнишна",
+          "attr_value_id": 1038867,
+          "value_id": 1202966331,
+          "attr_value_type": "",
+          "attr_group_id": 24,
+          "attr_group_name": "Идентификация товара",
+          "published_date": "2022-07-08T03:46:37+03:00"
+        },
+        {
+          "attr_id": 2630,
+          "attr_name": "Страна производства",
+          "attr_value": "Россия",
+          "attr_value_type": "",
+          "attr_group_id": 24,
+          "attr_group_name": "Идентификация товара",
+          "value_id": 1202966328,
+          "published_date": "2022-07-08T03:46:37+03:00"
+        },
+        {
+          "attr_id": 2710,
+          "attr_name": "Тип упаковки",
+          "attr_value": "БУТЫЛКА",
+          "attr_value_type": "",
+          "attr_group_id": 14,
+          "attr_group_name": "Тип и материал упаковки",
+          "value_id": 1202966334,
+          "published_date": "2022-07-08T03:46:37+03:00",
+          "gtin": "4607058925529",
+          "multiplier": "1.00",
+          "level": "trade-unit"
+        },
+        {
+          "attr_id": 2710,
+          "attr_name": "Тип упаковки",
+          "attr_value": "ТЕРМОУСАДОЧНАЯ/УСАДОЧНАЯ УПАКОВКА",
+          "attr_value_type": "",
+          "attr_group_id": 14,
+          "attr_group_name": "Тип и материал упаковки",
+          "value_id": 1202966337,
+          "published_date": "2022-07-08T03:46:37+03:00",
+          "gtin": "4607058925604",
+          "multiplier": "6.00",
+          "level": "inner-pack"
+        },
+        {
+          "attr_id": 2713,
+          "attr_name": "Материал упаковки",
+          "attr_value": "ПОЛИЭТИЛЕНТЕРЕФТАЛАТ (ПЭТ/ПЭТФ)",
+          "attr_value_type": "",
+          "attr_group_id": 14,
+          "attr_group_name": "Тип и материал упаковки",
+          "value_id": 1202966340,
+          "published_date": "2022-07-08T03:46:37+03:00",
+          "gtin": "4607058925529",
+          "multiplier": "1.00",
+          "level": "trade-unit"
+        },
+        {
+          "attr_id": 2713,
+          "attr_name": "Материал упаковки",
+          "attr_value": "ПОЛИЭТИЛЕН (PE)",
+          "attr_value_type": "",
+          "attr_group_id": 14,
+          "attr_group_name": "Тип и материал упаковки",
+          "value_id": 1202966343,
+          "published_date": "2022-07-08T03:46:37+03:00",
+          "gtin": "4607058925604",
+          "multiplier": "6.00",
+          "level": "inner-pack"
+        },
+        {
+          "attr_id": 3959,
+          "attr_name": "Группа ТНВЭД",
+          "attr_value": "0403",
+          "attr_value_type": "",
+          "attr_group_id": 22,
+          "attr_group_name": "Нормативно-сопроводительная документация",
+          "value_id": 1202966367,
+          "published_date": "2022-07-08T03:46:37+03:00"
+        },
+        {
+          "attr_id": 4424,
+          "attr_name": "Наименование упаковки товара",
+          "attr_value": "Биойогурт фруктовый \"лесная ягода\" 2,5% 6X",
+          "attr_value_type": "",
+          "attr_group_id": 24,
+          "attr_group_name": "Идентификация товара",
+          "value_id": 1202966319,
+          "published_date": "2022-07-08T03:46:37+03:00",
+          "gtin": "4607058925604",
+          "multiplier": "6.00",
+          "level": "inner-pack"
+        },
+        {
+          "attr_id": 13763,
+          "attr_name": "Идентификатор вложения в упаковку (GTIN)",
+          "attr_value": "4607058925529",
+          "attr_value_type": "",
+          "attr_group_id": 81,
+          "attr_group_name": "Содержимое упаковки",
+          "value_id": 1202966391,
+          "published_date": "2022-07-08T03:46:37+03:00",
+          "gtin": "4607058925604",
+          "multiplier": "6.00",
+          "level": "inner-pack"
+        },
+        {
+          "attr_id": 13933,
+          "attr_name": "Код ТНВЭД",
+          "attr_value": "0403203100",
+          "attr_value_type": "",
+          "attr_group_id": 22,
+          "attr_group_name": "Нормативно-сопроводительная документация",
+          "value_id": 1202966370,
+          "published_date": "2022-07-08T03:46:37+03:00"
+        },
+        {
+          "attr_id": 15281,
+          "attr_name": "Тип продукта",
+          "attr_value": "ЙОГУРТ",
+          "attr_value_type": "",
+          "attr_group_id": 103,
+          "attr_group_name": "Потребительские свойства",
+          "value_id": 1202966346,
+          "published_date": "2022-07-08T03:46:37+03:00"
+        },
+        {
+          "attr_id": 15305,
+          "attr_name": "Продукция для детского питания",
+          "attr_value": "НЕТ",
+          "attr_value_type": "",
+          "attr_group_id": 103,
+          "attr_group_name": "Потребительские свойства",
+          "value_id": 1202966355,
+          "published_date": "2022-07-08T03:46:37+03:00"
+        },
+        {
+          "attr_id": 15448,
+          "attr_name": "Заявленный объём / вес нетто",
+          "attr_value": "400",
+          "attr_value_type": "г",
+          "attr_group_id": 24,
+          "attr_group_name": "Идентификация товара",
+          "value_id": 1202966325,
+          "published_date": "2022-07-08T03:46:37+03:00"
+        },
+        {
+          "attr_id": 15653,
+          "attr_name": "Подлежит ветеринарному контролю (надзору)",
+          "attr_value": "ДА",
+          "attr_value_type": "",
+          "attr_group_id": 1024,
+          "attr_group_name": "Данные для ФГИС ВетИС",
+          "value_id": 1202966373,
+          "published_date": "2022-07-08T03:46:37+03:00"
+        },
+        {
+          "attr_id": 15897,
+          "attr_name": "Специализированная пищевая продукция",
+          "attr_value": "НЕТ",
+          "attr_value_type": "",
+          "attr_group_id": 103,
+          "attr_group_name": "Потребительские свойства",
+          "value_id": 1202966358,
+          "published_date": "2022-07-08T03:46:37+03:00"
+        },
+        {
+          "attr_id": 15952,
+          "attr_name": "Тип продукции",
+          "attr_value": "Пищевые продукты",
+          "attr_value_type": "",
+          "attr_group_id": 1024,
+          "attr_group_name": "Данные для ФГИС ВетИС",
+          "value_id": 1202966376,
+          "published_date": "2022-07-08T03:46:37+03:00"
+        },
+        {
+          "attr_id": 15955,
+          "attr_name": "Продукция",
+          "attr_value": "Молоко и молочная продукция",
+          "attr_value_type": "",
+          "attr_group_id": 1024,
+          "attr_group_name": "Данные для ФГИС ВетИС",
+          "value_id": 1202966379,
+          "published_date": "2022-07-08T03:46:37+03:00"
+        },
+        {
+          "attr_id": 15958,
+          "attr_name": "Вид продукции",
+          "attr_value": "биойогурт, полученный из молока, подвергнутого пастеризации",
+          "attr_value_type": "",
+          "attr_group_id": 1024,
+          "attr_group_name": "Данные для ФГИС ВетИС",
+          "value_id": 1202966382,
+          "published_date": "2023-09-07T07:27:15+03:00"
+        },
+        {
+          "attr_id": 15961,
+          "attr_name": "Категория продукции",
+          "attr_value": "Готовая продукция",
+          "attr_value_type": "",
+          "attr_group_id": 1024,
+          "attr_group_name": "Данные для ФГИС ВетИС",
+          "value_id": 1202966385,
+          "published_date": "2022-07-08T03:46:37+03:00"
+        },
+        {
+          "attr_id": 15973,
+          "attr_name": "ГОСТ",
+          "attr_value": "НЕТ СООТВЕТСТВИЯ",
+          "attr_value_type": "---",
+          "attr_group_id": 1024,
+          "attr_group_name": "Данные для ФГИС ВетИС",
+          "value_id": 1202966388,
+          "published_date": "2022-07-08T03:46:37+03:00"
+        },
+        {
+          "attr_id": 21500,
+          "attr_name": "Срок хранения до 40 суток (включительно)",
+          "attr_value": "ДА",
+          "attr_value_type": "",
+          "attr_group_id": 7,
+          "attr_group_name": "Эксплуатация и условия хранения",
+          "value_id": 1202966364,
+          "published_date": "2022-07-08T03:46:37+03:00"
+        },
+        {
+          "attr_id": 22269,
+          "attr_name": "Товар с переменным количеством",
+          "attr_value": "НЕТ",
+          "attr_value_type": "",
+          "attr_group_id": 24,
+          "attr_group_name": "Идентификация товара",
+          "value_id": 1202966322,
+          "published_date": "2022-07-08T03:46:37+03:00"
+        },
+        {
+          "attr_id": 23557,
+          "attr_name": "Декларация о соответствии",
+          "attr_value": "6342312",
+          "attr_value_type": "",
+          "attr_group_id": 1065,
+          "attr_group_name": "Разрешительная документация",
+          "value_id": 2677878994,
+          "published_date": "2023-10-27T11:38:59+03:00"
+        },
+        {
+          "attr_id": 23811,
+          "attr_name": "Автоприкрепление сведений по ДС/СС к кодам идентификации",
+          "attr_value": "ДА",
+          "attr_value_type": "",
+          "attr_group_id": 1065,
+          "attr_group_name": "Разрешительная документация",
+          "value_id": 2677878991,
+          "published_date": "2023-10-27T11:38:59+03:00"
+        }
+      ],
+      "good_reviews": [],
+      "good_reviews_count": 0,
+      "good_prices": [],
+      "is_tech_gtin": false,
+      "first_sign_date": "2022-07-08 03:46:38"
+    }
+  ],
+  "milkData": {
+    "codeData": {
+      "cis": "0104607058925529215w:Dop",
+      "gtin": "04607058925529",
+      "sgtin": "046070589255295w:Dop"
+    },
+    "tnvd": "0403906100",
+    "productName": "Биойогурт фруктовый \"лесная ягода\" 2,5%",
+    "producerName": "ООО \"САЯНМОЛОКО\"",
+    "producedDate": 1753747200000,
+    "introducedDate": 1753728765915,
+    "applicationDate": 1753727037469,
+    "brand": "Семёнишна",
+    "certDoc": {
+      "certDocType": "CONFORMITY_DECLARATION",
+      "number": "ЕАЭС N RU Д-RU.РА01.В.84925/20",
+      "date": 1600300800000,
+      "indx": 6342312
+    },
+    "certDocList": [
+      {
+        "certDocType": "CONFORMITY_DECLARATION",
+        "number": "ЕАЭС N RU Д-RU.РА01.В.84925/20",
+        "date": 1600300800000,
+        "indx": 6342312
+      }
+    ],
+    "status": "RETIRED",
+    "country": "RU",
+    "productProperty": {
+      "emissionType": "LOCAL",
+      "packType": "UNIT",
+      "fat": "2.5",
+      "structure": "молоко цельное,молоко обезжиренное,молоко сухое обезжиренное, наполнитель для пищевых продуктов \"Лесная ягода\" (сахар,патока кукурузная, пюре фруктово-ягодное,вода,загуститель (модифицированный крахмал), краситель",
+      "volumeWeight": "400 г",
+      "producerInn": "2442012944",
+      "paymentGroup": 3
+    },
+    "prVetDocumentLink": "https://mercury.vetrf.ru/pub/operatorui?_action=findVetDocumentFormByUuid&uuid=49930be7-c097-4b35-96e1-5be2eef24abb",
+    "prVetDocument": "49930be7-c097-4b35-96e1-5be2eef24abb",
+    "innerItems": {
+      "countChildren": 0
+    },
+    "cisInfo": {
+      "withdrawReason": "RETAIL",
+      "receiptDate": 1754313180000
+    },
+    "isRb": false,
+    "expireDate": 1754956800000,
+    "expirationDate": "2025-08-12T00:00:00.000Z",
+    "isPerishable": false,
+    "expiration": -878330708,
+    "lastDocId": "87337384440800424417482",
+    "vsdStatus": "CONFIRMED",
+    "markWithdraw": true,
+    "manufacturerName": "ООО \"САЯНМОЛОКО\""
+  },
+  "expirations": [
+    {
+      "gtin": "04607058925529",
+      "showDetails": false,
+      "showIcons": false,
+      "showTimer": false,
+      "statusText": "Срок годности истёк 10 дней назад"
+    }
+  ],
+  "wrongDocs": false,
+  "vsdStatus": "CONFIRMED",
+  "statusV2": "expired_sold"
+}

@@ -1,0 +1,359 @@
+{
+  "id": 473783274,
+  "codeFounded": true,
+  "checkResult": true,
+  "code": "0104670111600015215.e31<oO7a<sJ\u001d935GzR",
+  "checkDate": 1756372227099,
+  "category": "water",
+  "productName": "Вода питьевая негазированная \"Серебро Хакасии\" 1 л",
+  "status": "ok",
+  "warning": "ok",
+  "isPerishable": false,
+  "expiration": 22949372902,
+  "codeResolveData": {
+    "gtin": "04670111600015",
+    "cis": "5.e31<oO7a<sJ",
+    "gsOne": true,
+    "verified": true,
+    "valid": true,
+    "codeCategory": "water",
+    "rawCode": "0104670111600015215.e31<oO7a<sJ\u001d935GzR",
+    "ais": {
+      "gtin": "04670111600015",
+      "serial": "5.e31<oO7a<sJ",
+      "imitoEnd93": "5GzR"
+    },
+    "groups": [
+      13
+    ],
+    "found": true,
+    "country": 5,
+    "known": true,
+    "externalCodeType": "GS1_AISTR_SHORT",
+    "isBlocked": false
+  },
+  "catalogData": [
+    {
+      "good_id": 119688915,
+      "identified_by": [
+        {
+          "value": "4670111600015",
+          "type": "gtin",
+          "multiplier": 1,
+          "level": "trade-unit"
+        },
+        {
+          "value": "4670111600664",
+          "type": "gtin",
+          "multiplier": 6,
+          "level": "inner-pack"
+        }
+      ],
+      "good_name": "Вода питьевая негазированная \"Серебро Хакасии\" 1 л",
+      "is_kit": false,
+      "is_set": false,
+      "set_gtins": [],
+      "good_url": "https://национальный-каталог.рф/product/4670111600015-ru-voda-pitevaya-negazirovannaya-serebro-hakasii-1-l",
+      "good_status": "published",
+      "create_date": "2022-02-21 13:09:41",
+      "update_date": "2025-02-28 10:14:35",
+      "producer_inn": "1910009374",
+      "producer_name": "Общество с ограниченной ответственностью \"Альпина\"",
+      "categories": [
+        {
+          "cat_id": 30387,
+          "cat_name": "Воды питьевые и минеральные"
+        },
+        {
+          "cat_id": 235978,
+          "cat_name": "11.07.11.121 Воды природные питьевые упакованные негазированные"
+        },
+        {
+          "cat_id": 238835,
+          "cat_name": "2201101100 Природные минеральные воды, негазированные"
+        }
+      ],
+      "brand_id": 953287,
+      "brand_name": "Альпина",
+      "good_images": [],
+      "good_attrs": [
+        {
+          "attr_id": 2478,
+          "attr_name": "Полное наименование товара",
+          "attr_value": "Вода питьевая негазированная \"Серебро Хакасии\" 1 л",
+          "attr_value_type": "",
+          "attr_group_id": 24,
+          "attr_group_name": "Идентификация товара",
+          "value_id": 1016757297,
+          "published_date": "2022-02-24T12:24:47+03:00"
+        },
+        {
+          "attr_id": 22284,
+          "attr_name": "Объём потребительской единицы",
+          "attr_value": "1",
+          "attr_value_type": "л",
+          "attr_group_id": 24,
+          "attr_group_name": "Идентификация товара",
+          "value_id": 1016757303,
+          "published_date": "2022-02-24T12:24:47+03:00"
+        },
+        {
+          "attr_id": 2504,
+          "attr_name": "Товарный знак",
+          "attr_value": "Альпина",
+          "attr_value_id": 953287,
+          "value_id": 1016757306,
+          "attr_value_type": "",
+          "attr_group_id": 24,
+          "attr_group_name": "Идентификация товара",
+          "published_date": "2022-02-24T12:24:47+03:00"
+        },
+        {
+          "attr_id": 2710,
+          "attr_name": "Тип упаковки",
+          "attr_value": "БУТЫЛКА",
+          "attr_value_type": "",
+          "attr_group_id": 14,
+          "attr_group_name": "Тип и материал упаковки",
+          "value_id": 1016757309,
+          "published_date": "2022-02-24T12:24:47+03:00",
+          "gtin": "4670111600015",
+          "multiplier": "1.00",
+          "level": "trade-unit"
+        },
+        {
+          "attr_id": 2710,
+          "attr_name": "Тип упаковки",
+          "attr_value": "ТЕРМОУСАДОЧНАЯ/УСАДОЧНАЯ УПАКОВКА",
+          "attr_value_type": "",
+          "attr_group_id": 14,
+          "attr_group_name": "Тип и материал упаковки",
+          "value_id": 7440529050,
+          "published_date": "2025-02-28T10:14:35+03:00",
+          "gtin": "4670111600664",
+          "multiplier": "6.00",
+          "level": "inner-pack"
+        },
+        {
+          "attr_id": 2713,
+          "attr_name": "Материал упаковки",
+          "attr_value": "ПОЛИЭТИЛЕНТЕРЕФТАЛАТ (ПЭТ/ПЭТФ)",
+          "attr_value_type": "",
+          "attr_group_id": 14,
+          "attr_group_name": "Тип и материал упаковки",
+          "value_id": 1016757312,
+          "published_date": "2022-02-24T12:24:47+03:00",
+          "gtin": "4670111600015",
+          "multiplier": "1.00",
+          "level": "trade-unit"
+        },
+        {
+          "attr_id": 2713,
+          "attr_name": "Материал упаковки",
+          "attr_value": "ПОЛИЭТИЛЕН НИЗКОЙ ПЛОТНОСТИ (LDPE)",
+          "attr_value_type": "",
+          "attr_group_id": 14,
+          "attr_group_name": "Тип и материал упаковки",
+          "value_id": 7440529056,
+          "published_date": "2025-02-28T10:14:35+03:00",
+          "gtin": "4670111600664",
+          "multiplier": "6.00",
+          "level": "inner-pack"
+        },
+        {
+          "attr_id": 15281,
+          "attr_name": "Тип продукта",
+          "attr_value": "ВОДА ПИТЬЕВАЯ",
+          "attr_value_type": "",
+          "attr_group_id": 103,
+          "attr_group_name": "Потребительские свойства",
+          "value_id": 1016757315,
+          "published_date": "2022-02-24T12:24:47+03:00"
+        },
+        {
+          "attr_id": 549,
+          "attr_name": "Метод газирования",
+          "attr_value": "НЕГАЗИРОВАННАЯ",
+          "attr_value_type": "",
+          "attr_group_id": 103,
+          "attr_group_name": "Потребительские свойства",
+          "value_id": 1016757318,
+          "published_date": "2022-02-24T12:24:47+03:00"
+        },
+        {
+          "attr_id": 2473,
+          "attr_name": "Общая минерализация",
+          "attr_value": "0,2-0,8",
+          "attr_value_type": "г/ куб. дм",
+          "attr_group_id": 103,
+          "attr_group_name": "Потребительские свойства",
+          "value_id": 1016757321,
+          "published_date": "2022-02-24T12:24:47+03:00"
+        },
+        {
+          "attr_id": 15305,
+          "attr_name": "Продукция для детского питания",
+          "attr_value": "НЕТ",
+          "attr_value_type": "",
+          "attr_group_id": 103,
+          "attr_group_name": "Потребительские свойства",
+          "value_id": 1016757324,
+          "published_date": "2022-02-24T12:24:47+03:00"
+        },
+        {
+          "attr_id": 2483,
+          "attr_name": "Состав",
+          "attr_value": "Основной ионный состав (мг/дм³): кальций от 10 до 60, магний не более 20, калий не более 5, натрий от 50 до 100, хлориды не более 50, сульфаты от 50 до 150, гидрокарбонаты от 100 до 500.",
+          "attr_value_type": "",
+          "attr_group_id": 26,
+          "attr_group_name": "Состав",
+          "value_id": 1016757327,
+          "published_date": "2022-02-24T12:24:47+03:00"
+        },
+        {
+          "attr_id": 22287,
+          "attr_name": "Срок годности товара",
+          "attr_value": "360",
+          "attr_value_type": "сут; дн",
+          "attr_group_id": 7,
+          "attr_group_name": "Эксплуатация и условия хранения",
+          "value_id": 1016757330,
+          "published_date": "2024-04-28T07:29:50+03:00"
+        },
+        {
+          "attr_id": 3959,
+          "attr_name": "Группа ТНВЭД",
+          "attr_value": "2201",
+          "attr_value_type": "",
+          "attr_group_id": 22,
+          "attr_group_name": "Нормативно-сопроводительная документация",
+          "value_id": 1016757333,
+          "published_date": "2022-02-24T12:24:47+03:00"
+        },
+        {
+          "attr_id": 13933,
+          "attr_name": "Код ТНВЭД",
+          "attr_value": "2201101100",
+          "attr_value_type": "",
+          "attr_group_id": 22,
+          "attr_group_name": "Нормативно-сопроводительная документация",
+          "value_id": 1016757336,
+          "published_date": "2022-02-24T12:24:47+03:00"
+        },
+        {
+          "attr_id": 3961,
+          "attr_name": "Код ОКПД2",
+          "attr_value": "11.07.11.121",
+          "attr_value_type": "",
+          "attr_group_id": 22,
+          "attr_group_name": "Нормативно-сопроводительная документация",
+          "value_id": 1016757339,
+          "published_date": "2022-02-24T12:24:47+03:00"
+        },
+        {
+          "attr_id": 23557,
+          "attr_name": "Декларация о соответствии",
+          "attr_value": "59567112",
+          "attr_value_type": "",
+          "attr_group_id": 1065,
+          "attr_group_name": "Разрешительная документация",
+          "value_id": 2661200128,
+          "published_date": "2024-10-15T10:48:51+03:00"
+        },
+        {
+          "attr_id": 4424,
+          "attr_name": "Наименование упаковки товара",
+          "attr_value": "Вода питьевая негазированная \"Серебро Хакасии\" 1 л Х6",
+          "attr_value_type": "",
+          "attr_group_id": 24,
+          "attr_group_name": "Идентификация товара",
+          "value_id": 7440529044,
+          "published_date": "2025-02-28T10:14:35+03:00",
+          "gtin": "4670111600664",
+          "multiplier": "6.00",
+          "level": "inner-pack"
+        },
+        {
+          "attr_id": 13763,
+          "attr_name": "Идентификатор вложения в упаковку (GTIN)",
+          "attr_value": "4670111600015",
+          "attr_value_type": "",
+          "attr_group_id": 81,
+          "attr_group_name": "Содержимое упаковки",
+          "value_id": 7440529062,
+          "published_date": "2025-02-28T10:14:35+03:00",
+          "gtin": "4670111600664",
+          "multiplier": "6.00",
+          "level": "inner-pack"
+        }
+      ],
+      "good_reviews": [],
+      "good_reviews_count": 0,
+      "good_prices": [],
+      "is_tech_gtin": false,
+      "first_sign_date": "2022-02-24 12:24:47"
+    }
+  ],
+  "waterData": {
+    "codeData": {
+      "cis": "0104670111600015215.e31<oO7a<sJ",
+      "gtin": "04670111600015",
+      "sgtin": "046701116000155.e31<oO7a<sJ"
+    },
+    "tnvd": "2201101100",
+    "productName": "Вода питьевая негазированная \"Серебро Хакасии\" 1 л",
+    "producerInn": "1910009374",
+    "producerName": "ООО \"АЛЬПИНА\"",
+    "producedDate": 1748217600000,
+    "applicationDate": 1748403177885,
+    "name": "Вода питьевая негазированная \"Серебро Хакасии\" 1 л",
+    "brand": "Альпина",
+    "certDoc": {
+      "certDocType": "CONFORMITY_DECLARATION",
+      "number": "ЕАЭС N RU Д-RU.РА09.В.05357/24",
+      "date": 1727913600000,
+      "indx": 59567112
+    },
+    "certDocList": [
+      {
+        "certDocType": "CONFORMITY_DECLARATION",
+        "number": "ЕАЭС N RU Д-RU.РА09.В.05357/24",
+        "date": 1727913600000,
+        "indx": 59567112
+      }
+    ],
+    "status": "INTRODUCED",
+    "lastDocId": "4e1c22b6-0559-4ed2-86eb-9a73a5c407df",
+    "country": "RU",
+    "productProperty": {
+      "volumeTradeUnit": "1 л",
+      "productType": "ВОДА ПИТЬЕВАЯ",
+      "structure": "Основной ионный состав (мг/дм³): кальций от 10 до 60, магний не более 20, калий не более 5, натрий от 50 до 100, хлориды не более 50, сульфаты от 50 до 150, гидрокарбонаты от 100 до 500.",
+      "mineralization": "0,2-0,8 г/ куб. дм",
+      "carbonationMethod": "НЕГАЗИРОВАННАЯ",
+      "babyFoodProduct": "НЕТ",
+      "expireDuration": "360 сут; дн",
+      "packType": "UNIT",
+      "emissionType": "LOCAL",
+      "producerInn": "1910009374",
+      "producedDate": 1748217600000,
+      "paymentGroup": 2
+    },
+    "cisInfo": {},
+    "innerItems": {
+      "countChildren": 0
+    },
+    "introducedDate": 1748407540563,
+    "expireDate": 1779321600000,
+    "expirationDate": "2026-05-21T00:00:00Z",
+    "isPerishable": false,
+    "expiration": 22949372902,
+    "emergency": false,
+    "manufacturerName": "ООО \"АЛЬПИНА\"",
+    "markWithdraw": false,
+    "licences": true
+  },
+  "wrongDocs": false,
+  "emergency": false,
+  "statusV2": "ok"
+}

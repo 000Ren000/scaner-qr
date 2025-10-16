@@ -1,4 +1,37 @@
 {
-  "name": "scaner-qr",
-  "slug": "scaner-qr"
+  "expo": {
+    "name": "Сканер маркировки",
+    "slug": "scaner-qr",
+    "icon": "./assets/images/icon.png",
+    "scheme": "scanerqr",
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow $(PRODUCT_NAME) to access your camera",
+          "microphonePermission": "Allow $(PRODUCT_NAME) to access your microphone",
+          "recordAudioAndroid": true
+        }
+      ],
+      [
+        "expo-font"
+      ],
+      "expo-router"
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "1ed5ffbd-6e1d-4b84-af5c-09d76aff62a8"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.000ren000.scanerqr",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.scanerqr.app"
+    }
+  }
 }
